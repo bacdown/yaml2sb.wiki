@@ -36,7 +36,7 @@ python3 sub2singbox.py ./subscription.yaml \
   -o ./sing-box.json
 ```
 
-网页可上传自定义模板文件；API 可通过 `template_json` 提交 JSON 对象或 JSON 字符串。`template` 与 `template_json` 不能同时指定。详见 [[API|HTTP API]]。
+网页可上传自定义模板文件；API 可通过 `template_json` 提交 JSON 对象或 JSON 字符串。`template` 与 `template_json` 不能同时指定。详见 [[HTTP API|API]]。
 
 ## 输出验证
 

@@ -65,10 +65,10 @@ python3 web_server.py
 python3 web_server.py --host 0.0.0.0 --port 8080
 ```
 
-公开监听前应启用 API 密钥并配置适当的网络访问控制；详见 [[Deployment|部署方式]]。
+公开监听前应启用 API 密钥并配置适当的网络访问控制；详见 [[部署方式|Deployment]]。
 
 ## 接下来
 
-- 查看 [[Supported-Formats|支持的格式和协议]]，确认订阅内容可解析。
-- 查看 [[Templates|模板和策略组]]，了解转换结果如何合并到目标配置。
-- 使用自动化集成时，参考 [[API|HTTP API]]。
+- 查看 [[支持的格式和协议|Supported-Formats]]，确认订阅内容可解析。
+- 查看 [[模板和策略组|Templates]]，了解转换结果如何合并到目标配置。
+- 使用自动化集成时，参考 [[HTTP API|API]]。

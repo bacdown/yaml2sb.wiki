@@ -94,7 +94,7 @@ Vercel `/api` 接受 `url` 或 `urls`：
 }
 ```
 
-`template` 和 `template_json` 不可同时提供。模板的策略组合并逻辑见 [[Templates|模板和策略组]]。
+`template` 和 `template_json` 不可同时提供。模板的策略组合并逻辑见 [[模板和策略组|Templates]]。
 
 ## 响应状态
 

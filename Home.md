@@ -4,12 +4,12 @@ yaml2sb 将 Clash YAML、Base64 订阅和常见代理 URI 转换为 sing-box JSO
 
 ## 文档导航
 
-- [[Getting-Started|快速上手]]：安装依赖，转换本地文件或订阅链接。
-- [[Supported-Formats|支持的格式和协议]]：查看输入格式、代理类型及支持边界。
-- [[Templates|模板和策略组]]：选择内置模板，或准备自己的 sing-box JSON 模板。
-- [[API|HTTP API]]：提交文本、订阅链接或自定义模板。
-- [[Deployment|部署方式]]：在本机、Docker Compose 或 Vercel 运行。
-- [[Troubleshooting|常见问题]]：排查输入、模板和部署问题。
+- [[快速上手|Getting-Started]]：安装依赖，转换本地文件或订阅链接。
+- [[支持的格式和协议|Supported-Formats]]：查看输入格式、代理类型及支持边界。
+- [[模板和策略组|Templates]]：选择内置模板，或准备自己的 sing-box JSON 模板。
+- [[HTTP API|API]]：提交文本、订阅链接或自定义模板。
+- [[部署方式|Deployment]]：在本机、Docker Compose 或 Vercel 运行。
+- [[常见问题|Troubleshooting]]：排查输入、模板和部署问题。
 
 ## 一般使用流程
 
@@ -32,4 +32,4 @@ yaml2sb 将 Clash YAML、Base64 订阅和常见代理 URI 转换为 sing-box JSO
 
 ## 安全提示
 
-订阅链接、节点密码、UUID 和转换结果都可能包含私密凭据。不要将真实订阅或完整配置提交到公开仓库、issue 或日志。API 默认不启用密钥认证；公网部署前请阅读 [[Deployment|部署方式]] 和 [[API|HTTP API]]。
+订阅链接、节点密码、UUID 和转换结果都可能包含私密凭据。不要将真实订阅或完整配置提交到公开仓库、issue 或日志。API 默认不启用密钥认证；公网部署前请阅读 [[部署方式|Deployment]] 和 [[HTTP API|API]]。

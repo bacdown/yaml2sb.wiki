@@ -9,7 +9,7 @@ python3 -m pip install -r requirements.txt
 python3 sub2singbox.py --help
 ```
 
-详细转换示例见 [[Getting-Started|快速上手]]。
+详细转换示例见 [[快速上手|Getting-Started]]。
 
 ## 本地网页
 
